@@ -23,7 +23,7 @@ Figure 3: World Environment <br>
 6. you can put as many obstacles as you want, for example using the previous "cube_obstacle"
 <br>
 7. now your scene should be something like this <br>
-<img width="1470" height="661" alt="image" src="https://github.com/user-attachments/assets/91b018d7-49b5-41df-b98f-9e65859fb031" />
+<img height="661" alt="image" src="https://github.com/user-attachments/assets/91b018d7-49b5-41df-b98f-9e65859fb031" />
 <br>
 8. if you run it, it should work properly:
 <img width="1125"  alt="image" src="https://github.com/user-attachments/assets/b4296233-9c16-43a8-aa45-b255165d95a9" />
