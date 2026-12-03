@@ -7,7 +7,7 @@ each node also need to have a "MeshInstance3D" children to make it render proper
 <br>
 <img width="356" alt="image" src="https://github.com/user-attachments/assets/3e420d4d-19c9-48c5-a03c-528825ec61f4" />
 <br>
-Figure 2: collisions for the wall. the 4th layer, called "wall-shadow-receiver", make it interact with the light and with the player
+Figure 2: collisions for the wall. the 4th layer, called "wall-shadow-receiver", allows the player to enter it when in shadow mode
 <br>
 2. Also, there should be a "World Environment" Node to make light work properly. the simplest configuration is this:<br>
 <img width="442" alt="image" src="https://github.com/user-attachments/assets/080219ad-b4ba-4a37-81d2-949ec4bee951" />
