@@ -1,5 +1,5 @@
 ## First
-import in the format glTF. Then add the whole zip folder to test/meshes folder.
+import in the format glTF. Then add the whole zip folder to res://scenes/tests/room_01_test/meshes/
 
 
 ## Second
